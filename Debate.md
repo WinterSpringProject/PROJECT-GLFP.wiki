@@ -1,3 +1,4 @@
+- Meet 210131
 
 1. 프로젝트 이름
 checkmate -> 청년광장 -> 경숲 -> GLFP (Gyeongui Line Forest Park)
