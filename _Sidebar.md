@@ -4,9 +4,9 @@
 
 🐿️ [Honor_Code](Honor_Code)
 
-🐿️ [Commit-Convention](Commit_Convention)
+🐿️ [Commit_Convention](Commit_Convention)
 
-🐿️ [Code-Convention](Code_Convention)
+🐿️ [Code_Convention](Code_Convention)
 
 ## 🌳 Debate 🌳
 
