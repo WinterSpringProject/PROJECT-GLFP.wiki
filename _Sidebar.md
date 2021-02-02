@@ -1,4 +1,4 @@
-## [Home] (https://github.com/WinterSpringProject/PROJECT-GLFP/wiki)
+## [Home](https://github.com/WinterSpringProject/PROJECT-GLFP/wiki)
 
 ## 🌳 Ground Rule 🌳
 
