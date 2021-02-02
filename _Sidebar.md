@@ -1,13 +1,13 @@
-## [Home](https://github.com/WinterSpringProject/PROJECT-GLFP/wiki)
+## 🌳 [Home] 🌳(https://github.com/WinterSpringProject/PROJECT-GLFP/wiki)
 
-## Ground Rule
+## 🌳 Ground Rule 🌳
 
-[Honor-Code](Honor_Code)
+🐿️ [Honor-Code](Honor_Code)
 
-[Commit-Convention](Commit_Convention)
+🐿️ [Commit-Convention](Commit_Convention)
 
-[Code-Convention](Code_Convention)
+🐿️ [Code-Convention](Code_Convention)
 
-## Debate
+## 🌳 Debate 🌳
 
-[2021/01/31](Meet_210131)
+[2021-01-31](Meet_210131)
