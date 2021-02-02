@@ -2,7 +2,7 @@
 
 ## 🌳 Ground Rule 🌳
 
-🐿️ [Honor-Code](Honor_Code)
+🐿️ [GLFP's Rule](GLFP's Rule)
 
 🐿️ [Commit-Convention](Commit_Convention)
 
