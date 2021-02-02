@@ -2,7 +2,7 @@
 
 ## 🌳 Ground Rule 🌳
 
-🐿️ [GLFP's Rule](GLFP's Rule)
+🐿️ [Honor_Code](Honor_Code)
 
 🐿️ [Commit-Convention](Commit_Convention)
 
@@ -11,3 +11,4 @@
 ## 🌳 Debate 🌳
 
 [2021-01-31](Meet_210131)
+
