@@ -8,9 +8,12 @@
 
 🐿️ [Code_Convention](Code_Convention)
 
+🐿️ [Issue_Convention](Issue_Convention)
+
 ## 🌳 Debate 🌳
 
 - [2021-01-31](Meet_210131)
 
 ## 🌳 Plan 🌳
+
 - [Gantt-Chart](Gantt_Chart)
