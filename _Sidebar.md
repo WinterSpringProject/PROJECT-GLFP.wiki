@@ -8,7 +8,6 @@
 
 🐿️ [Code_Convention](Code_Convention)
 
-🐿️ [Issue_Convention](Issue_Convention)
 
 ## 🌳 Debate 🌳
 
