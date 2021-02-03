@@ -1,2 +1,2 @@
-# 🌈 GLFP’s Issue Convention
+# 🌈 GLFP Issue Convention
 
