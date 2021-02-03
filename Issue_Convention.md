@@ -1,0 +1,2 @@
+# 🌈 GLFP’s Issue Convention
+
