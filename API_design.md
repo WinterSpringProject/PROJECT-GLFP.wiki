@@ -18,7 +18,7 @@
     }
 
 ### MemberController Swagger
-
+<img width="1302" alt="memberController" src="https://user-images.githubusercontent.com/54574014/108615295-0ed05880-7446-11eb-9868-0129b87f965a.png">
 
 ### Board
 |Description|Method|URL|Request|Response|
@@ -43,3 +43,4 @@
 
 ### BoardController Swagger
 
+<img width="1303" alt="boardController" src="https://user-images.githubusercontent.com/54574014/108615297-1263df80-7446-11eb-8d33-1f7cd41f905a.png">
