@@ -9,12 +9,12 @@
 ### MemberDTO Details
 
     {
-    Long id : 회원 번호
-    String userAccount : 회원 아이디
-    String userPasswd : 회원 비밀번호
-    String userName : 회원 이름
-    int userSex : 회원 성별(0: 남성, 1: 여성)
-    String userEmail : 회원 이메일
+        Long id : 회원 번호
+        String userAccount : 회원 아이디
+        String userPasswd : 회원 비밀번호
+        String userName : 회원 이름
+        int userSex : 회원 성별(0: 남성, 1: 여성)
+        String userEmail : 회원 이메일
     }
 
 
@@ -31,11 +31,11 @@
 ### BoardDTO Details
 
     {
-    Long id : 게시물 번호
-    Member fkId : 회원 번호(Foreign key)
-    String postTitle : 게시물 제목
-    LocalDateTime postCreatedTime : 게시물 생성 시각
-    LocalDateTime postModifiedTime : 게시물 수정 시각
-    int matchStatus : 현재 매칭 상태(0: 매칭 대기, 1: 매칭 진행 중, 2: 매칭 완료)
-    String boardId : 게시판 번호 
+        Long id : 게시물 번호
+        Member fkId : 회원 번호(Foreign key)
+        String postTitle : 게시물 제목
+        LocalDateTime postCreatedTime : 게시물 생성 시각
+        LocalDateTime postModifiedTime : 게시물 수정 시각
+        int matchStatus : 현재 매칭 상태(0: 매칭 대기, 1: 매칭 진행 중, 2: 매칭 완료)
+        String boardId : 게시판 번호 
     }
