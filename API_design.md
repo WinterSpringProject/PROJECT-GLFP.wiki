@@ -17,6 +17,7 @@
         String userEmail : 회원 이메일
     }
 
+### MemberController Swagger
 
 
 ### Board
@@ -39,3 +40,6 @@
         int matchStatus : 현재 매칭 상태(0: 매칭 대기, 1: 매칭 진행 중, 2: 매칭 완료)
         String boardId : 게시판 번호 
     }
+
+### BoardController Swagger
+
