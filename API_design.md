@@ -6,6 +6,15 @@
 |수정|PUT|/member|MemberDTO|ResponseEntity: String
 |삭제|DELETE|/member/{member_id}||ResponseEntity: String
 
+### MemberDTO Details
+{
+    Long id : 회원 번호
+    String userAccount : 회원 아이디
+    String userPasswd : 회원 비밀번호
+    String userName : 회원 이름
+    int userSex : 회원 성별(0: 남성, 1: 여성으로 구분)
+    String userEmail : 회원 이메일
+}  
 
 ### Board
 |Description|Method|URL|Request|Response|
@@ -15,3 +24,14 @@
 |등록|POST|/board/post|BoardDTO|ResponseEntity: String
 |수정|PUT|/board/post/{post_id}|BoardDTO|ResponseEntity: Long
 |삭제|DELETE|/board/post/{post_id}||ResponseEntity: Long
+
+### BoardDTO Details
+{
+    Long id : 게시물 번호
+    Member fkId : 회원 번호(Foreign key)
+    String postTitle : 게시물 제목
+    LocalDateTime postCreatedTime : 게시물 생성 시각
+    LocalDateTime postModifiedTime : 게시물 수정 시각
+    int matchStatus : 현재 매칭 상태(0: 매칭 대기, 1: 매칭 진행 중, 2: 매칭 완료 로 구분되어 있으며, 해당 post에서 매칭 상태를 확인할 수 있도록 구성하였다. default: 0)
+    String boardId : 
+    
