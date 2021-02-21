@@ -10,7 +10,11 @@
 
 ## 🌳 info 🌳
 
-✍ [API](API_design)
+🦔 [API](API_design)
+
+🦔 [DB](Database)
+
+🦔 [Security](Security)
 
 ## 🌳 Debate 🌳
 
