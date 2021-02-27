@@ -16,6 +16,8 @@
 
 🦔 [Security](Security)
 
+🦔 [Chat](Chat)
+
 ## 🌳 Debate 🌳
 
 - [2021-01-31](Meet_210131)
