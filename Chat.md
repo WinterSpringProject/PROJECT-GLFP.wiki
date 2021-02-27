@@ -11,7 +11,7 @@ WebSocket은 하나의 URL을 통해 Connection이 맺어지고, 후에는 해�
 WebSocket handler 
 -> 특정 endpoint(“/ws/chat”)로 handshake 완료 후 맺어진 connection을 관리한다.
 
-채팅방의 구성
+### 채팅방의 구성
 1. Id (UUID)
 2. Name (제목)
 3. sessions => Set<WebSocketSessions>
@@ -21,7 +21,7 @@ ChatRoomController
 -> /chat/rooms -> 채팅방의 목록을 확인
 -> /chat/rooms/{id} -> 특정 id의 채팅방에 입장(glfp는 이걸 채택)
 
-ChatMessage의 구성
+### ChatMessage의 구성
 1. chatRoomId 
 2. Writer
 3. Message
@@ -81,20 +81,20 @@ Security
 Simple Text Oriented Message Protocol
 -> 메세지큐의 동작을 프로토콜로 정의
 
-메세지큐(브로커)의 개념
+## 메세지큐(브로커)의 개념
 
-브로커를 이용해서 meessage queue에 보낼 때
+### 브로커를 이용해서 meessage queue에 보낼 때
 1. direct로 보낼 것인지(Binding key)
 2. Topic으로 보낼 것인지(Routing pattern)
 3. Fanout으로 보낼 것인지(broadcasting)
 
-1 : N으로 보낼 땐
+### 1 : N으로 보낼 땐
 @SendTo(“/topic/…”)
 
-1 : 1로 보낼 땐
+### 1 : 1로 보낼 땐
 @SendToUser(“/queue/message”)
 여기서 에러처리도 가능함.
 
-annotation으로 처리하기 싫을 경우?
+### annotation으로 처리하기 싫을 경우?
 template.convertAndSend 사용 (topic)
 Template.convertAndSendToUser 사용 (queue)
