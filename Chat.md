@@ -98,3 +98,12 @@ Simple Text Oriented Message Protocol
 ### annotation으로 처리하기 싫을 경우?
 template.convertAndSend 사용 (topic)
 Template.convertAndSendToUser 사용 (queue)
+
+## Reference
+- https://rmcodestar.github.io/websocket/2019/02/11/spring-websocket/
+- https://supawer0728.github.io/2018/03/30/spring-websocket/
+- https://blog.naver.com/PostView.nhn?blogId=scw0531&logNo=221097188275&proxyReferer=http:%2F%2F221.163.210.133%2F (STOMP 관련 포스팅)
+- https://www.youtube.com/watch?v=Ax0fDdlBev8 (spring web-socket 활용방법 소개 영상)
+- https://daddyprogrammer.org/post/4691/spring-websocket-chatting-server-stomp-server/
+- https://hwiveloper.dev/2019/01/10/spring-boot-stomp-websocket/
+
