@@ -15,6 +15,7 @@
         String userName : 회원 이름
         int userSex : 회원 성별(0: 남성, 1: 여성)
         String userEmail : 회원 이메일
+        String role : 관리자 여부 구분
     }
 
 ### MemberController Swagger
