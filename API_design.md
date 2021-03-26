@@ -70,14 +70,25 @@
 
 - 삭제: 특정 게시물을 삭제한다.
 
+### ChatAPI
+|Description|Method|URL|Request|Response|
+|------------|------------|---------------|-------------|---------------|
+|메세지 전송|PUB|/pub/chat/message|MessageDTO||
+
 ### MessageDTO Details
 
     {
-        MessageType type : 메시지 타입 
+        MessageType type : 메시지 타입(ENTER, TALK, QUIT)
         String roomId : 방번호
         String sender : 메시지 보낸사람
         String message : 메시지
     }
+
+### ChatRoomAPI
+|Description|Method|URL|Request|Response|
+|------------|------------|---------------|-------------|---------------|
+|전체 조회|GET|/chat/room||List: ChatRoomDTO|
+|참여|SUB|/sub/chat/room/{room_id}|||
 
 ### ChatRoomDTO Details
 
