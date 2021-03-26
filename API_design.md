@@ -69,3 +69,22 @@
 - 수정: 특정 게시물을 수정한다.
 
 - 삭제: 특정 게시물을 삭제한다.
+
+### MessageDTO Details
+
+    {
+        MessageType type : 메시지 타입 
+        String roomId : 방번호
+        String sender : 메시지 보낸사람
+        String message : 메시지
+    }
+
+### ChatRoomDTO Details
+
+    {
+        String roomId : 채팅방 id
+        String name : 채팅방 이름
+        long userCount : 채팅방 참여 중인 인원
+    }
+
+
