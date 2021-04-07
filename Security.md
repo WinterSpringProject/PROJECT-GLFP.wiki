@@ -31,7 +31,8 @@ Cross-origin : 상호간의 Document에 접근 불가, 매우 제한적 객체�
 네트워크 API를 통해 다른 서버에 자원을 요청할 때 write(+embed)하는 것은 SO이든 CO이든 일반적으로 가능하다. (preflight일 때는 write도 할 수 없다.)
 단, Read는 일반적으로 Cross origin일 경우 불가
 Embedding이 가능하기 때문에 일부 정보가 누출될 가능성도 있다.
-Preflight : 실제 요청을 보내기 전에 서비스에 대한 CORS(원본 간 리소스 공유) 규칙을 쿼리합니다. => CSRF(Cross Site Request Forgery) 문제가 발생할 수 있음. 
+
+* Preflight : 실제 요청을 보내기 전에 서비스에 대한 CORS(원본 간 리소스 공유) 규칙을 쿼리합니다. => CSRF(Cross Site Request Forgery) 문제가 발생할 수 있음. 
 
 Cross origin간의 API를 통해 데이터를 읽어들어야할 경우?
 -> Access-Control-Allow-Origin header에 이 데이터를 읽을 수 있는 origin을 따로 넣어준다. (단, 허용할 origin만 추가하여 사용해야한다.)
