@@ -25,7 +25,7 @@
 - [2021-02-21](Meet_210221)
 - [2021-02-27](Meet_210227)
 - [2021-03-23](Meet_210323)
-- [Tech Stack](Tech Stack)
+- [Tech Stack](Tech_Stack)
 ## 🌳 Plan 🌳
 
 - [Gantt-Chart](Gantt_Chart)
